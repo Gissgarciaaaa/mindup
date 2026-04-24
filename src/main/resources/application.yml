@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: mindup-dannayjeronimo
+  datasource:
+    url: jdbc:h2:mem:mindupdb
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: false
+
+server:
+  error:
+    include-message: always
+
+app:
+  security:
+    jwt-secret: 8f4f5cb73b1f46c0a714f2d0a5a0b6f48a76f5187be9fd6cf0d9dd4b07cc40a7
+    jwt-expiration-minutes: 180
