@@ -1,8 +1,8 @@
 package com.taller.bookstore.mindupdannayjeronimo.security;
 
-import com.taller.bookstore.mindupdannayjeronimo.common.exception.ResourceNotFoundException;
-import com.taller.bookstore.mindupdannayjeronimo.domain.model.AppUser;
-import com.taller.bookstore.mindupdannayjeronimo.domain.repository.AppUserRepository;
+import com.taller.bookstore.mindupdannayjeronimo.config.exception.ResourceNotFoundException;
+import com.taller.bookstore.mindupdannayjeronimo.entity.AppUser;
+import com.taller.bookstore.mindupdannayjeronimo.repository.AppUserRepository;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
@@ -36,3 +36,4 @@ public class MindUpUserDetailsService implements UserDetailsService {
         );
     }
 }
+

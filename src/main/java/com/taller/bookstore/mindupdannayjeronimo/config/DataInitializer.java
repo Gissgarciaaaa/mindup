@@ -1,10 +1,10 @@
 package com.taller.bookstore.mindupdannayjeronimo.config;
 
-import com.taller.bookstore.mindupdannayjeronimo.domain.enums.ResourceCategory;
-import com.taller.bookstore.mindupdannayjeronimo.domain.enums.RiskLevel;
-import com.taller.bookstore.mindupdannayjeronimo.domain.enums.RoleName;
-import com.taller.bookstore.mindupdannayjeronimo.domain.model.*;
-import com.taller.bookstore.mindupdannayjeronimo.domain.repository.*;
+import com.taller.bookstore.mindupdannayjeronimo.entity.enums.ResourceCategory;
+import com.taller.bookstore.mindupdannayjeronimo.entity.enums.RiskLevel;
+import com.taller.bookstore.mindupdannayjeronimo.entity.enums.RoleName;
+import com.taller.bookstore.mindupdannayjeronimo.entity.*;
+import com.taller.bookstore.mindupdannayjeronimo.repository.*;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -112,3 +112,4 @@ public class DataInitializer {
         };
     }
 }
+
